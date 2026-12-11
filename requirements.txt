@@ -1,0 +1,6 @@
+PySide6
+Pillow
+python-docx
+PyMuPDF
+numpy
+rapidocr-onnxruntime
